@@ -1,13 +1,9 @@
 # G-CRYPTO008
 ### Official Repository of Good Earth Enterprise
 
-![Status](https://img.shields.io/badge/Status-Active-00ff88)
-![Location](https://img.shields.io/badge/Location-Philippines-blue)
-![Organization](https://img.shields.io/badge/Org-Good%20Earth%20Enterprise-green)
+Welcome to the official GitHub repository of **G-Crypto008**, the digital presence of **Angelo Llanera Ranille**, Founder of **Good Earth Enterprise**.
 
-Welcome to the official GitHub repository of **G-Crypto008**, the digital presence of the Founder of **Good Earth Enterprise**.
-
-This repository serves as the official hub for projects, learning, and innovations in technology and business — from Bulacan, Philippines to the world.
+This repository serves as the official hub for projects, learning, and innovations in technology and business — from the Philippines to the world.
 
 ---
 
@@ -19,9 +15,9 @@ This repository serves as the official hub for projects, learning, and innovatio
 - **Business** - Practical and sustainable solutions through Good Earth Enterprise.
 - **Global Vision** - Starting locally, connecting globally.
 
-**Location:** Partida, Norzagaray, Bulacan, Philippines  
+**Location:** Philippines  
 **Organization:** Good Earth Enterprise  
-**Founder:** G-Crypto008
+**Founder:** Angelo Llanera Ranille
 
 ---
 
@@ -44,7 +40,7 @@ This repository serves as the official hub for projects, learning, and innovatio
 
 ---
 
-## 📦 How to Use This Repository
+## 📦 How to Use
 
 1. Clone the repository:
 ```bash
